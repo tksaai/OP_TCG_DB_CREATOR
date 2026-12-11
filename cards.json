@@ -77255,5 +77255,877 @@
     "getInfo": "スタートデッキ 黄 ユースタス・キッド【ST-36】",
     "seriesTitle": "スタートデッキ 黄 ユースタス・キッド",
     "seriesCode": "ST-36"
+  },
+  {
+    "uniqueId": "ST37-001_dummy.gif",
+    "cardNumber": "ST37-001",
+    "cardName": "モンキー・Ｄ・ルフィ",
+    "furigana": "モンキー・ディー・ルフィ",
+    "rarity": "L",
+    "cardType": "LEADER",
+    "color": [
+      "赤",
+      "青"
+    ],
+    "costLifeType": "ライフ",
+    "costLifeValue": 3,
+    "power": 5000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "ルール上、自分は特徴《アラバスタ王国》を持つカードしかデッキに入れることができない。【アタック時】カード2枚を引く。その後、このターン終了時、自分の手札が7枚になるように手札を捨てる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-002_dummy.gif",
+    "cardNumber": "ST37-002",
+    "cardName": "ウソップ",
+    "furigana": "ウソップ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 1000,
+    "counter": 1000,
+    "attribute": "射",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)【KO時】相手のパワー2000以下のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-003_dummy.gif",
+    "cardNumber": "ST37-003",
+    "cardName": "サンジ",
+    "furigana": "サンジ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 3000,
+    "counter": 2000,
+    "attribute": "打",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【登場時】自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手の元々のパワー4000以下のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-004_dummy.gif",
+    "cardNumber": "ST37-004",
+    "cardName": "トニートニー・チョッパー",
+    "furigana": "トニートニー・チョッパー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 6000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "動物",
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "-",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-005_dummy.gif",
+    "cardNumber": "ST37-005",
+    "cardName": "ナミ",
+    "furigana": "ナミ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": 1000,
+    "counter": 2000,
+    "attribute": "知",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【起動メイン】このキャラをトラッシュに置くことができる：自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手のキャラ1枚までを、このターン中、パワー-2000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-006_dummy.gif",
+    "cardNumber": "ST37-006",
+    "cardName": "ポートガス・Ｄ・エース",
+    "furigana": "ポートガス・ディー・エース",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 8,
+    "power": 8000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "アラバスタ王国",
+      "白ひげ海賊団"
+    ],
+    "block": 5,
+    "effectText": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)【登場時】相手のキャラ1枚までを、このターン中、パワー-3000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-007_dummy.gif",
+    "cardNumber": "ST37-007",
+    "cardName": "モンキー・Ｄ・ルフィ",
+    "furigana": "モンキー・ディー・ルフィ",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 9000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【速攻】(このカードは登場したターンにアタックできる)【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：相手のパワー10000以下のキャラ1枚までを、このターン中、効果を無効にする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-008_dummy.gif",
+    "cardNumber": "ST37-008",
+    "cardName": "ロロノア・ゾロ",
+    "furigana": "ロロノア・ゾロ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 4000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【ドン!!×1】このキャラのパワー+1000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-009_dummy.gif",
+    "cardNumber": "ST37-009",
+    "cardName": "イガラム",
+    "furigana": "イガラム",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": 2000,
+    "counter": 2000,
+    "attribute": "射",
+    "features": [
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "自分の特徴《アラバスタ王国》を持つキャラが相手の効果で場を離れる場合、代わりにこのキャラを持ち主のデッキの下に置くことができる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-010_dummy.gif",
+    "cardNumber": "ST37-010",
+    "cardName": "コーザ",
+    "furigana": "コーザ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 2,
+    "power": 3000,
+    "counter": 1000,
+    "attribute": "斬",
+    "features": [
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "【登場時】カード1枚を引き、自分の手札1枚を捨てる。【KO時】相手は自身の手札1枚を捨てる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-011_dummy.gif",
+    "cardNumber": "ST37-011",
+    "cardName": "スモーカー",
+    "furigana": "スモーカー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": 8000,
+    "counter": 1000,
+    "attribute": "特",
+    "features": [
+      "アラバスタ王国",
+      "海軍"
+    ],
+    "block": 5,
+    "effectText": "-",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-012_dummy.gif",
+    "cardNumber": "ST37-012",
+    "cardName": "チャカ＆ペル",
+    "furigana": "チャカペル",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "【速攻】(このカードは登場したターンにアタックできる)【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーが特徴《アラバスタ王国》を持つ場合、アタックの対象をこのキャラにする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-013_dummy.gif",
+    "cardNumber": "ST37-013",
+    "cardName": "ネフェルタリ・ビビ＆カルー",
+    "furigana": "",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": "-",
+    "counter": 1000,
+    "attribute": "斬/打",
+    "features": [
+      "動物",
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "【KO時】自分の手札からコスト5以下のキャラカード1枚までを、登場させる。【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。その後、相手の手札が5枚以上ある場合、相手は自身の手札1枚を捨てる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-014_dummy.gif",
+    "cardNumber": "ST37-014",
+    "cardName": "マツゲ",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": 1000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "動物",
+      "アラバスタ王国"
+    ],
+    "block": 5,
+    "effectText": "自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、このキャラは【ブロッカー】を得る。(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-015_dummy.gif",
+    "cardNumber": "ST37-015",
+    "cardName": "お前の方が 小物だろ!!!",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【カウンター】自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
+    "trigger": "【】相手のパワー5000以下のキャラ1枚までを、トラッシュに置く。",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-016_dummy.gif",
+    "cardNumber": "ST37-016",
+    "cardName": "お前は何もわかっちゃいねェ…!!!",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【メイン】自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手の元々のパワー3000以下のキャラ1枚までを、KOする。【カウンター】自分のリーダーを、このバトル中、パワー+3000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST37-017_dummy.gif",
+    "cardNumber": "ST37-017",
+    "cardName": "おれはお前を越えていく!!!!",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "赤"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "アラバスタ王国",
+      "麦わらの一味"
+    ],
+    "block": 5,
+    "effectText": "【メイン】自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、相手の元々のパワー10000以下のキャラ1枚までを、トラッシュに置く。",
+    "trigger": "【】相手のリーダーかキャラ1枚までを、このターン中、パワー-3000。",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-001_dummy.gif",
+    "cardNumber": "ST38-001",
+    "cardName": "Mr.0(クロコダイル)",
+    "furigana": "",
+    "rarity": "L",
+    "cardType": "LEADER",
+    "color": [
+      "青",
+      "黒"
+    ],
+    "costLifeType": "ライフ",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【アタック時】自分の手札1枚を捨てることができる：カード1枚を引く。【起動メイン】【ターン1回】自分の元々のコスト3以上の『B・W』を含む特徴を持つキャラ1枚をKOできる：カード1枚を引く。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-002_dummy.gif",
+    "cardNumber": "ST38-002",
+    "cardName": "ミス・ウェンズデー",
+    "furigana": "ミス・ウェンズデー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": 2000,
+    "attribute": "斬",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "-",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-003_dummy.gif",
+    "cardNumber": "ST38-003",
+    "cardName": "ミス・オールサンデー",
+    "furigana": "ミス・オールサンデー",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【登場時】相手は自身の手札1枚を捨てる。【KO時】自分の手札から「ミス・オールサンデー」以外のコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。その後、相手のキャラ1枚までを、このターン中、パワー-2000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-004_dummy.gif",
+    "cardNumber": "ST38-004",
+    "cardName": "ミス・ゴールデンウィーク(マリアンヌ)",
+    "furigana": "ミス・ゴールデンウィークマリアンヌ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": 1000,
+    "attribute": "知",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【登場時】/【KO時】コスト2以下のキャラ1枚までを、持ち主の手札に戻す。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-005_dummy.gif",
+    "cardNumber": "ST38-005",
+    "cardName": "ミス・ダブルフィンガー(ザラ)",
+    "furigana": "ミス・ダブルフィンガーザラ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)【登場時】/【KO時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。その後、カード1枚を引き、自分の手札1枚を捨てる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-006_dummy.gif",
+    "cardNumber": "ST38-006",
+    "cardName": "ミス・バレンタイン(ミキータ)",
+    "furigana": "ミス・バレンタインミキータ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 5000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【KO時】自分のリーダーが『B・W』を含む特徴を持つ場合、カード2枚を引く。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-007_dummy.gif",
+    "cardNumber": "ST38-007",
+    "cardName": "ミス・メリークリスマス(ドロフィー)",
+    "furigana": "ミス・メリークリスマスドロフィー",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": 2000,
+    "counter": 1000,
+    "attribute": "斬",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)【KO時】自分の手札が4枚以下の場合、カード1枚を引く。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-008_dummy.gif",
+    "cardNumber": "ST38-008",
+    "cardName": "Mr.0(クロコダイル)",
+    "furigana": "",
+    "rarity": "SR",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 7,
+    "power": 7000,
+    "counter": "-",
+    "attribute": "特",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【登場時】/【KO時】以下から1つを選ぶ。・自分のトラッシュからコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。・相手のコスト5以下のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-009_dummy.gif",
+    "cardNumber": "ST38-009",
+    "cardName": "Mr.1(ダズ・ボーネス)",
+    "furigana": "ミスターワンダズ・ボーネス",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": "-",
+    "attribute": "斬",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "自分のトラッシュが10枚以上ある場合、このキャラは【速攻】を得る。(このカードは登場したターンにアタックできる)",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-010_dummy.gif",
+    "cardNumber": "ST38-010",
+    "cardName": "Mr.2・ボン・クレー(ベンサム)",
+    "furigana": "ミスターツー・ボン・クレーベンサム",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 2000,
+    "counter": 2000,
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【KO時】自分の手札からコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-011_dummy.gif",
+    "cardNumber": "ST38-011",
+    "cardName": "Mr.3(ギャルディーノ)",
+    "furigana": "ミスタースリーギャルディーノ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 3,
+    "power": 2000,
+    "counter": 2000,
+    "attribute": "特",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【登場時】カード1枚を引き、自分の手札1枚を捨てる。【KO時】相手のコスト2以下のキャラ1枚までを、KOする。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-012_dummy.gif",
+    "cardNumber": "ST38-012",
+    "cardName": "Mr.4(ベーブ)",
+    "furigana": "ミスターフォーベーブ",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": 6000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【起動メイン】【ターン1回】自分のトラッシュから『B・W』を含む特徴を持つカード2枚を好きな順番でデッキの下に置くことができる：このキャラは、次の相手のエンドフェイズ終了時まで、パワー+2000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-013_dummy.gif",
+    "cardNumber": "ST38-013",
+    "cardName": "Mr.5(ジェム)",
+    "furigana": "ミスターファイブジェム",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 6,
+    "power": 7000,
+    "counter": 1000,
+    "attribute": "特",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【登場時】自分のリーダーが『B・W』を含む特徴を持ち、相手の元々のコスト4以上のキャラが2枚以上いる場合、相手のコスト5以下のキャラ1枚までを、KOする。【KO時】相手の手札が6枚以上ある場合、相手は自身の手札2枚を捨てる。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-014_dummy.gif",
+    "cardNumber": "ST38-014",
+    "cardName": "Mr.9",
+    "furigana": "ミスターナイン",
+    "rarity": "C",
+    "cardType": "CHARACTER",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 4,
+    "power": 6000,
+    "counter": 1000,
+    "attribute": "打",
+    "features": [
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "-",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-015_dummy.gif",
+    "cardNumber": "ST38-015",
+    "cardName": "自惚れるなよ 小物が……",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "青"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【メイン】自分のリーダーが『B・W』を含む特徴を持つ場合、コスト2以下のキャラ1枚までを、持ち主の手札かデッキの下に戻す。【カウンター】自分のリーダーを、このバトル中、パワー+3000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-016_dummy.gif",
+    "cardNumber": "ST38-016",
+    "cardName": "このおれを誰だと思ってやがる!!!",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 1,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【メイン】自分のドン!!1枚をレストにできる：自分のトラッシュから『B・W』を含む特徴を持つカード1枚までを、手札に加える。【カウンター】自分のトラッシュが10枚以上ある場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
+    "trigger": "",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
+  },
+  {
+    "uniqueId": "ST38-017_dummy.gif",
+    "cardNumber": "ST38-017",
+    "cardName": "勝負ありだ 直 毒が体をめぐる",
+    "furigana": "",
+    "rarity": "C",
+    "cardType": "EVENT",
+    "color": [
+      "黒"
+    ],
+    "costLifeType": "コスト",
+    "costLifeValue": 5,
+    "power": "-",
+    "counter": "-",
+    "attribute": "-",
+    "features": [
+      "王下七武海",
+      "B・W"
+    ],
+    "block": 5,
+    "effectText": "【メイン】相手のコスト5以下のキャラ1枚までを、KOする。その後、自分の『B・W』を含む特徴を持つキャラ1枚までを、KOする。",
+    "trigger": "【】このカードの【メイン】効果を発動する。",
+    "getInfo": "",
+    "seriesTitle": "",
+    "seriesCode": ""
   }
 ]
